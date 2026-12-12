@@ -14,7 +14,7 @@
 <h3 align="center">Languages</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=swift,python,ts,js,html,css,cs,bash,vim" alt="Swift, Python, TypeScript, JavaScript, HTML, CSS, C#, Bash, Vim" />
+    <img src="https://skillicons.dev/icons?i=swift,python,ts,js,html,css,cs,kotlin,bash,vim" alt="Swift, Python, TypeScript, JavaScript, HTML, CSS, C#, Kotlin, Bash, Vim" />
   </a>
 </p>
 
