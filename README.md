@@ -1,4 +1,4 @@
-<h3 align="center">Hello, I'm Jonathan 👋</a> 👋</h3>
+<h3 align="center">Hello, I'm Jonathan 👋</h3>
 <br>
 <p align="center">
   🍎 Software Engineer
@@ -8,6 +8,14 @@
    <h5 align="center">
     <code><a href="https://www.linkedin.com/in/jonathan-nunez-/"><img width="22" src="https://res.cloudinary.com/dkevcmz3i/image/upload/v1620506336/Personal/Github%20front%20readme/linkedin_wzkegb.svg"> LinkedIn </a></code>
   </h5>
+</p>
+
+
+<h3 align="center">Languages</h3>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=swift,python,ts,js,html,css,cs,bash" alt="Swift, Python, TypeScript, JavaScript, HTML, CSS, C#, Bash" />
+  </a>
 </p>
 
 
